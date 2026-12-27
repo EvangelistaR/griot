@@ -37,7 +37,7 @@ Spec-driven development documents for Griot, a conversational web UI inspired by
 | [008](./008-design-system-and-theme.md) | Design system and theme | Implemented |
 | [009](./009-pwa-installation.md) | PWA installation | Implemented |
 | [010](./010-runtime-and-deployment.md) | Runtime, configuration and deployment | Implemented |
-| [011](./011-bilingual-interface.md) | Bilingual interface (PT-BR / EN) | Planned |
+| [011](./011-bilingual-interface.md) | Bilingual interface (PT-BR / EN) | Implemented |
 
 ## ADR → spec traceability
 
